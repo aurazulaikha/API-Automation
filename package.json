@@ -1,0 +1,25 @@
+{
+  "name": "mocha",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "mocha tests/api_automation.js",
+    "test:json": "mocha tests/jsonschema.js",
+    "test": "mocha tests/api_automation.js --reporter mochawesome",
+    "test:run": "mocha tests/api_automation.js",
+    "report": "start mochawesome-report/mochawesome.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "mocha": "^11.8.0",
+    "mochawesome": "^8.0.1"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0"
+  }
+}
